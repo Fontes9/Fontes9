@@ -24,7 +24,6 @@ Featured Public Projects
 | [DividirConta](https://github.com/Fontes9/DividirConta) | Kotlin, Jetpack Compose | Lightweight bill and tip splitting Android app with clean separation between domain calculation logic and reactive UI. |
 | [Calculadora](https://github.com/Fontes9/Calculadora) | Kotlin, Jetpack Compose | Dual-mode (basic & scientific) Android calculator built with adaptive Compose layouts. |
 | [GreenCommunity-Website](https://github.com/Fontes9/GreenCommunity-Website) | HTML5, CSS3, JavaScript, Vercel | Static multi-page website for the Green Community eco-sustainability mobile platform. |
-| [Trabalho-Pratico-I-ISI](https://github.com/Fontes9/Trabalho-Pratico-I-ISI) | Pentaho Kettle, SQL, Node-RED, MQTT | End-to-end ETL pipeline integrating CSV, JSON, XML, and SQL sources with automated cleaning, reporting, and dashboard alerts. |
 
 Tech Stack
 ----------
